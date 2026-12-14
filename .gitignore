@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.mp4
+*.wav
+# 场景音效请自行下载，不要提交进仓库（授权各异）
+examples/*/sfx/*
+!examples/*/sfx/.gitkeep
